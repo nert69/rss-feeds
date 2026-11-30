@@ -6,7 +6,21 @@
     <description>Latest news from Habbo Hotel Origins</description>
     <language>en</language>
     <atom:link href="https://raw.githubusercontent.com/nert69/rss-feeds/main/habbo-origins-community.rss" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 27 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Relics Of The Gods: The Winners 🏆</title>
+      <link>https://origins.habbo.com/community/article/5430/relics-of-the-gods-the-winners</link>
+      <guid isPermaLink="true">https://origins.habbo.com/community/article/5430/relics-of-the-gods-the-winners</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Relics Of The Gods: The Winners 🏆</description>
+    </item>
+    <item>
+      <title>This Week’s Events</title>
+      <link>https://origins.habbo.com/community/article/5421/this-weeks-events-46</link>
+      <guid isPermaLink="true">https://origins.habbo.com/community/article/5421/this-weeks-events-46</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <description>This Week’s Events</description>
+    </item>
     <item>
       <title>Funky Friday: The Marble Divan</title>
       <link>https://origins.habbo.com/community/article/5415/funky-friday-the-marble-divan</link>
@@ -62,20 +76,6 @@
       <guid isPermaLink="true">https://origins.habbo.com/community/article/5339/realm-of-the-gods-is-here</guid>
       <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
       <description>Realm Of The Gods Is Here 🍯</description>
-    </item>
-    <item>
-      <title>Keystone Is Now The Habbo Origins Client</title>
-      <link>https://origins.habbo.com/community/article/5336/keystone-is-now-the-habbo-origins-client</link>
-      <guid isPermaLink="true">https://origins.habbo.com/community/article/5336/keystone-is-now-the-habbo-origins-client</guid>
-      <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Keystone Is Now The Habbo Origins Client</description>
-    </item>
-    <item>
-      <title>This Week’s Events</title>
-      <link>https://origins.habbo.com/community/article/5331/this-weeks-events-44</link>
-      <guid isPermaLink="true">https://origins.habbo.com/community/article/5331/this-weeks-events-44</guid>
-      <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
-      <description>This Week’s Events</description>
     </item>
   </channel>
 </rss>
