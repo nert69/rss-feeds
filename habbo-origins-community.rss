@@ -6,7 +6,28 @@
     <description>Latest news from Habbo Hotel Origins</description>
     <language>en</language>
     <atom:link href="https://raw.githubusercontent.com/nert69/rss-feeds/main/habbo-origins-community.rss" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 30 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>A Chill In The Air: Frost Is Coming To Origins…</title>
+      <link>https://origins.habbo.com/community/article/5433/a-chill-in-the-air-frost-is-coming-to-origins</link>
+      <guid isPermaLink="true">https://origins.habbo.com/community/article/5433/a-chill-in-the-air-frost-is-coming-to-origins</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <description>A Chill In The Air: Frost Is Coming To Origins…</description>
+    </item>
+    <item>
+      <title>A Door A Day: The Christmas Calendar Is Open!</title>
+      <link>https://origins.habbo.com/community/article/5440/a-door-a-day-the-christmas-calendar-is-open</link>
+      <guid isPermaLink="true">https://origins.habbo.com/community/article/5440/a-door-a-day-the-christmas-calendar-is-open</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <description>A Door A Day: The Christmas Calendar Is Open!</description>
+    </item>
+    <item>
+      <title>Snowstorm Is Back: Grab Your Gloves!</title>
+      <link>https://origins.habbo.com/community/article/5437/snowstorm-is-back-grab-your-gloves</link>
+      <guid isPermaLink="true">https://origins.habbo.com/community/article/5437/snowstorm-is-back-grab-your-gloves</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Snowstorm Is Back: Grab Your Gloves!</description>
+    </item>
     <item>
       <title>Relics Of The Gods: The Winners 🏆</title>
       <link>https://origins.habbo.com/community/article/5430/relics-of-the-gods-the-winners</link>
@@ -55,27 +76,6 @@
       <guid isPermaLink="true">https://origins.habbo.com/community/article/5397/virus-outbreak-last-hope-winners</guid>
       <pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
       <description>Virus Outbreak: Last Hope - Winners</description>
-    </item>
-    <item>
-      <title>Funky Friday: The Nemean Lion Rug</title>
-      <link>https://origins.habbo.com/community/article/5348/funky-friday-the-nemean-lion-rug</link>
-      <guid isPermaLink="true">https://origins.habbo.com/community/article/5348/funky-friday-the-nemean-lion-rug</guid>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Funky Friday: The Nemean Lion Rug</description>
-    </item>
-    <item>
-      <title>Rare: The Delphic Codex 📖</title>
-      <link>https://origins.habbo.com/community/article/5343/rare-the-delphic-codex</link>
-      <guid isPermaLink="true">https://origins.habbo.com/community/article/5343/rare-the-delphic-codex</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Rare: The Delphic Codex 📖</description>
-    </item>
-    <item>
-      <title>Realm Of The Gods Is Here 🍯</title>
-      <link>https://origins.habbo.com/community/article/5339/realm-of-the-gods-is-here</link>
-      <guid isPermaLink="true">https://origins.habbo.com/community/article/5339/realm-of-the-gods-is-here</guid>
-      <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Realm Of The Gods Is Here 🍯</description>
     </item>
   </channel>
 </rss>
