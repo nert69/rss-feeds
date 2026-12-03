@@ -6,7 +6,14 @@
     <description>Latest news from Habbo Hotel Origins</description>
     <language>en</language>
     <atom:link href="https://raw.githubusercontent.com/nert69/rss-feeds/main/habbo-origins-community.rss" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 01 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Snug As A Bug: Cosy Christmas Room Competition</title>
+      <link>https://origins.habbo.com/community/article/5448/snug-as-a-bug-cosy-christmas-room-competition</link>
+      <guid isPermaLink="true">https://origins.habbo.com/community/article/5448/snug-as-a-bug-cosy-christmas-room-competition</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Snug As A Bug: Cosy Christmas Room Competition</description>
+    </item>
     <item>
       <title>A Chill In The Air: Frost Is Coming To Origins…</title>
       <link>https://origins.habbo.com/community/article/5433/a-chill-in-the-air-frost-is-coming-to-origins</link>
@@ -69,13 +76,6 @@
       <guid isPermaLink="true">https://origins.habbo.com/community/article/5399/this-weeks-events-45</guid>
       <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
       <description>This Week’s Events</description>
-    </item>
-    <item>
-      <title>Virus Outbreak: Last Hope - Winners</title>
-      <link>https://origins.habbo.com/community/article/5397/virus-outbreak-last-hope-winners</link>
-      <guid isPermaLink="true">https://origins.habbo.com/community/article/5397/virus-outbreak-last-hope-winners</guid>
-      <pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Virus Outbreak: Last Hope - Winners</description>
     </item>
   </channel>
 </rss>
