@@ -6,7 +6,21 @@
     <description>Latest news from Habbo Hotel Origins</description>
     <language>en</language>
     <atom:link href="https://raw.githubusercontent.com/nert69/rss-feeds/main/habbo-origins-community.rss" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 07 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>The Snowstorm Cup Is Coming ❄️🏆</title>
+      <link>https://origins.habbo.com/community/article/5474/the-snowstorm-cup-is-coming</link>
+      <guid isPermaLink="true">https://origins.habbo.com/community/article/5474/the-snowstorm-cup-is-coming</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <description>The Snowstorm Cup Is Coming ❄️🏆</description>
+    </item>
+    <item>
+      <title>Rare: The Christmas Reindeer 🦌</title>
+      <link>https://origins.habbo.com/community/article/5469/rare-the-christmas-reindeer</link>
+      <guid isPermaLink="true">https://origins.habbo.com/community/article/5469/rare-the-christmas-reindeer</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Rare: The Christmas Reindeer 🦌</description>
+    </item>
     <item>
       <title>The Starlight Spectacular Lights Up On Friday</title>
       <link>https://origins.habbo.com/community/article/5465/the-starlight-spectacular-lights-up-on-friday</link>
@@ -62,20 +76,6 @@
       <guid isPermaLink="true">https://origins.habbo.com/community/article/5430/relics-of-the-gods-the-winners</guid>
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
       <description>Relics Of The Gods: The Winners 🏆</description>
-    </item>
-    <item>
-      <title>This Week’s Events</title>
-      <link>https://origins.habbo.com/community/article/5421/this-weeks-events-46</link>
-      <guid isPermaLink="true">https://origins.habbo.com/community/article/5421/this-weeks-events-46</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <description>This Week’s Events</description>
-    </item>
-    <item>
-      <title>Funky Friday: The Marble Divan</title>
-      <link>https://origins.habbo.com/community/article/5415/funky-friday-the-marble-divan</link>
-      <guid isPermaLink="true">https://origins.habbo.com/community/article/5415/funky-friday-the-marble-divan</guid>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Funky Friday: The Marble Divan</description>
     </item>
   </channel>
 </rss>
