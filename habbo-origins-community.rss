@@ -6,7 +6,14 @@
     <description>Latest news from Habbo Hotel Origins</description>
     <language>en</language>
     <atom:link href="https://raw.githubusercontent.com/nert69/rss-feeds/main/habbo-origins-community.rss" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 11 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>This Week’s Events</title>
+      <link>https://origins.habbo.com/community/article/5508/this-weeks-events-48</link>
+      <guid isPermaLink="true">https://origins.habbo.com/community/article/5508/this-weeks-events-48</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <description>This Week’s Events</description>
+    </item>
     <item>
       <title>Last Call For The Snow Bunny Army!</title>
       <link>https://origins.habbo.com/community/article/5504/last-call-for-the-snow-bunny-army</link>
@@ -69,13 +76,6 @@
       <guid isPermaLink="true">https://origins.habbo.com/community/article/5448/snug-as-a-bug-cosy-christmas-room-competition</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <description>Snug As A Bug: Cosy Christmas Room Competition</description>
-    </item>
-    <item>
-      <title>A Chill In The Air: Frost Is Coming To Origins…</title>
-      <link>https://origins.habbo.com/community/article/5433/a-chill-in-the-air-frost-is-coming-to-origins</link>
-      <guid isPermaLink="true">https://origins.habbo.com/community/article/5433/a-chill-in-the-air-frost-is-coming-to-origins</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <description>A Chill In The Air: Frost Is Coming To Origins…</description>
     </item>
   </channel>
 </rss>
