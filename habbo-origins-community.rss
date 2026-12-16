@@ -6,7 +6,21 @@
     <description>Latest news from Habbo Hotel Origins</description>
     <language>en</language>
     <atom:link href="https://raw.githubusercontent.com/nert69/rss-feeds/main/habbo-origins-community.rss" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 15 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Apprentice Of Frostmere: Room Competition</title>
+      <link>https://origins.habbo.com/community/article/5529/apprentice-of-frostmere-room-competition</link>
+      <guid isPermaLink="true">https://origins.habbo.com/community/article/5529/apprentice-of-frostmere-room-competition</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Apprentice Of Frostmere: Room Competition</description>
+    </item>
+    <item>
+      <title>Frostwick's Ice Gnome Has Arrived!</title>
+      <link>https://origins.habbo.com/community/article/5526/frostwicks-ice-gnome-has-arrived</link>
+      <guid isPermaLink="true">https://origins.habbo.com/community/article/5526/frostwicks-ice-gnome-has-arrived</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Frostwick's Ice Gnome Has Arrived!</description>
+    </item>
     <item>
       <title>The Survival Trials</title>
       <link>https://origins.habbo.com/community/article/5516/the-survival-trials</link>
@@ -62,20 +76,6 @@
       <guid isPermaLink="true">https://origins.habbo.com/community/article/5465/the-starlight-spectacular-lights-up-on-friday</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <description>The Starlight Spectacular Lights Up On Friday</description>
-    </item>
-    <item>
-      <title>This Week’s Events</title>
-      <link>https://origins.habbo.com/community/article/5455/this-weeks-events-47</link>
-      <guid isPermaLink="true">https://origins.habbo.com/community/article/5455/this-weeks-events-47</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <description>This Week’s Events</description>
-    </item>
-    <item>
-      <title>Funky Friday: Christmas Stockings (48 Hours Only)</title>
-      <link>https://origins.habbo.com/community/article/5452/funky-friday-christmas-stockings-48-hours-only</link>
-      <guid isPermaLink="true">https://origins.habbo.com/community/article/5452/funky-friday-christmas-stockings-48-hours-only</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Funky Friday: Christmas Stockings (48 Hours Only)</description>
     </item>
   </channel>
 </rss>
