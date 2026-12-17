@@ -6,7 +6,21 @@
     <description>Latest news from Habbo Hotel Origins</description>
     <language>en</language>
     <atom:link href="https://raw.githubusercontent.com/nert69/rss-feeds/main/habbo-origins-community.rss" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 16 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Changed Your Mind? Cancel Or Return Catalogue Purchases</title>
+      <link>https://origins.habbo.com/community/article/5534/changed-your-mind-cancel-or-return-catalogue-purchases</link>
+      <guid isPermaLink="true">https://origins.habbo.com/community/article/5534/changed-your-mind-cancel-or-return-catalogue-purchases</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Changed Your Mind? Cancel Or Return Catalogue Purchases</description>
+    </item>
+    <item>
+      <title>Glide Into Glory: Win The Exclusive Jade Sleigh!</title>
+      <link>https://origins.habbo.com/community/article/5545/glide-into-glory-win-the-exclusive-jade-sleigh</link>
+      <guid isPermaLink="true">https://origins.habbo.com/community/article/5545/glide-into-glory-win-the-exclusive-jade-sleigh</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Glide Into Glory: Win The Exclusive Jade Sleigh!</description>
+    </item>
     <item>
       <title>Apprentice Of Frostmere: Room Competition</title>
       <link>https://origins.habbo.com/community/article/5529/apprentice-of-frostmere-room-competition</link>
@@ -62,20 +76,6 @@
       <guid isPermaLink="true">https://origins.habbo.com/community/article/5474/the-snowstorm-cup-is-coming</guid>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
       <description>The Snowstorm Cup Is Coming ❄️🏆</description>
-    </item>
-    <item>
-      <title>Rare: The Christmas Reindeer 🦌</title>
-      <link>https://origins.habbo.com/community/article/5469/rare-the-christmas-reindeer</link>
-      <guid isPermaLink="true">https://origins.habbo.com/community/article/5469/rare-the-christmas-reindeer</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Rare: The Christmas Reindeer 🦌</description>
-    </item>
-    <item>
-      <title>The Starlight Spectacular Lights Up On Friday</title>
-      <link>https://origins.habbo.com/community/article/5465/the-starlight-spectacular-lights-up-on-friday</link>
-      <guid isPermaLink="true">https://origins.habbo.com/community/article/5465/the-starlight-spectacular-lights-up-on-friday</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <description>The Starlight Spectacular Lights Up On Friday</description>
     </item>
   </channel>
 </rss>
