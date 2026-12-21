@@ -6,7 +6,42 @@
     <description>Latest news from Habbo Hotel Origins</description>
     <language>en</language>
     <atom:link href="https://raw.githubusercontent.com/nert69/rss-feeds/main/habbo-origins-community.rss" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 17 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Development Blog – Breathing New Life Into Furniture With Dyes</title>
+      <link>https://origins.habbo.com/community/article/5555/development-blog-breathing-new-life-into-furniture-with-dyes</link>
+      <guid isPermaLink="true">https://origins.habbo.com/community/article/5555/development-blog-breathing-new-life-into-furniture-with-dyes</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Development Blog – Breathing New Life Into Furniture With Dyes</description>
+    </item>
+    <item>
+      <title>The Great Snowglobe Scavenger Hunt</title>
+      <link>https://origins.habbo.com/community/article/5574/the-great-snowglobe-scavenger-hunt</link>
+      <guid isPermaLink="true">https://origins.habbo.com/community/article/5574/the-great-snowglobe-scavenger-hunt</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>The Great Snowglobe Scavenger Hunt</description>
+    </item>
+    <item>
+      <title>Event Creators: Five New Faces And A Fantastic Year!</title>
+      <link>https://origins.habbo.com/community/article/5570/event-creators-five-new-faces-and-a-fantastic-year</link>
+      <guid isPermaLink="true">https://origins.habbo.com/community/article/5570/event-creators-five-new-faces-and-a-fantastic-year</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Event Creators: Five New Faces And A Fantastic Year!</description>
+    </item>
+    <item>
+      <title>This Week’s Events</title>
+      <link>https://origins.habbo.com/community/article/5554/this-weeks-events-49</link>
+      <guid isPermaLink="true">https://origins.habbo.com/community/article/5554/this-weeks-events-49</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>This Week’s Events</description>
+    </item>
+    <item>
+      <title>New: School Lockers With A Combination Lock 🔒</title>
+      <link>https://origins.habbo.com/community/article/5552/new-school-lockers-with-a-combination-lock</link>
+      <guid isPermaLink="true">https://origins.habbo.com/community/article/5552/new-school-lockers-with-a-combination-lock</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>New: School Lockers With A Combination Lock 🔒</description>
+    </item>
     <item>
       <title>Changed Your Mind? Cancel Or Return Catalogue Purchases</title>
       <link>https://origins.habbo.com/community/article/5534/changed-your-mind-cancel-or-return-catalogue-purchases</link>
@@ -41,41 +76,6 @@
       <guid isPermaLink="true">https://origins.habbo.com/community/article/5516/the-survival-trials</guid>
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
       <description>The Survival Trials</description>
-    </item>
-    <item>
-      <title>This Week’s Events</title>
-      <link>https://origins.habbo.com/community/article/5508/this-weeks-events-48</link>
-      <guid isPermaLink="true">https://origins.habbo.com/community/article/5508/this-weeks-events-48</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <description>This Week’s Events</description>
-    </item>
-    <item>
-      <title>Last Call For The Snow Bunny Army!</title>
-      <link>https://origins.habbo.com/community/article/5504/last-call-for-the-snow-bunny-army</link>
-      <guid isPermaLink="true">https://origins.habbo.com/community/article/5504/last-call-for-the-snow-bunny-army</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Last Call For The Snow Bunny Army!</description>
-    </item>
-    <item>
-      <title>The Rise Of Frostmere: Our First Feature Quest Is Here</title>
-      <link>https://origins.habbo.com/community/article/5490/the-rise-of-frostmere-our-first-feature-quest-is-here</link>
-      <guid isPermaLink="true">https://origins.habbo.com/community/article/5490/the-rise-of-frostmere-our-first-feature-quest-is-here</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <description>The Rise Of Frostmere: Our First Feature Quest Is Here</description>
-    </item>
-    <item>
-      <title>Your Habbo Rewind 2026 Is Live</title>
-      <link>https://origins.habbo.com/community/article/5482/your-habbo-rewind-2026-is-live</link>
-      <guid isPermaLink="true">https://origins.habbo.com/community/article/5482/your-habbo-rewind-2026-is-live</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Your Habbo Rewind 2026 Is Live</description>
-    </item>
-    <item>
-      <title>The Snowstorm Cup Is Coming ❄️🏆</title>
-      <link>https://origins.habbo.com/community/article/5474/the-snowstorm-cup-is-coming</link>
-      <guid isPermaLink="true">https://origins.habbo.com/community/article/5474/the-snowstorm-cup-is-coming</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <description>The Snowstorm Cup Is Coming ❄️🏆</description>
     </item>
   </channel>
 </rss>
