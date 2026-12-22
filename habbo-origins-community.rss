@@ -6,7 +6,28 @@
     <description>Latest news from Habbo Hotel Origins</description>
     <language>en</language>
     <atom:link href="https://raw.githubusercontent.com/nert69/rss-feeds/main/habbo-origins-community.rss" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 21 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>A Soft Landing In Frostmere!</title>
+      <link>https://origins.habbo.com/community/article/5603/a-soft-landing-in-frostmere</link>
+      <guid isPermaLink="true">https://origins.habbo.com/community/article/5603/a-soft-landing-in-frostmere</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <description>A Soft Landing In Frostmere!</description>
+    </item>
+    <item>
+      <title>The Survival Trials Winners</title>
+      <link>https://origins.habbo.com/community/article/5598/the-survival-trials-winners</link>
+      <guid isPermaLink="true">https://origins.habbo.com/community/article/5598/the-survival-trials-winners</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <description>The Survival Trials Winners</description>
+    </item>
+    <item>
+      <title>The Great Holiday Duck-out</title>
+      <link>https://origins.habbo.com/community/article/5592/the-great-holiday-duck-out</link>
+      <guid isPermaLink="true">https://origins.habbo.com/community/article/5592/the-great-holiday-duck-out</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <description>The Great Holiday Duck-out</description>
+    </item>
     <item>
       <title>Development Blog – Breathing New Life Into Furniture With Dyes</title>
       <link>https://origins.habbo.com/community/article/5555/development-blog-breathing-new-life-into-furniture-with-dyes</link>
@@ -55,27 +76,6 @@
       <guid isPermaLink="true">https://origins.habbo.com/community/article/5545/glide-into-glory-win-the-exclusive-jade-sleigh</guid>
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
       <description>Glide Into Glory: Win The Exclusive Jade Sleigh!</description>
-    </item>
-    <item>
-      <title>Apprentice Of Frostmere: Room Competition</title>
-      <link>https://origins.habbo.com/community/article/5529/apprentice-of-frostmere-room-competition</link>
-      <guid isPermaLink="true">https://origins.habbo.com/community/article/5529/apprentice-of-frostmere-room-competition</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Apprentice Of Frostmere: Room Competition</description>
-    </item>
-    <item>
-      <title>Frostwick's Ice Gnome Has Arrived!</title>
-      <link>https://origins.habbo.com/community/article/5526/frostwicks-ice-gnome-has-arrived</link>
-      <guid isPermaLink="true">https://origins.habbo.com/community/article/5526/frostwicks-ice-gnome-has-arrived</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Frostwick's Ice Gnome Has Arrived!</description>
-    </item>
-    <item>
-      <title>The Survival Trials</title>
-      <link>https://origins.habbo.com/community/article/5516/the-survival-trials</link>
-      <guid isPermaLink="true">https://origins.habbo.com/community/article/5516/the-survival-trials</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <description>The Survival Trials</description>
     </item>
   </channel>
 </rss>
