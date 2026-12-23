@@ -8,6 +8,13 @@
     <atom:link href="https://raw.githubusercontent.com/nert69/rss-feeds/main/habbo-origins-community.rss" rel="self" type="application/rss+xml" />
     <lastBuildDate>Tue, 22 Dec 2026 00:00:00 +0000</lastBuildDate>
     <item>
+      <title>A Very Merry Community Day</title>
+      <link>https://origins.habbo.com/community/article/5614/a-very-merry-community-day</link>
+      <guid isPermaLink="true">https://origins.habbo.com/community/article/5614/a-very-merry-community-day</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <description>A Very Merry Community Day</description>
+    </item>
+    <item>
       <title>A Soft Landing In Frostmere!</title>
       <link>https://origins.habbo.com/community/article/5603/a-soft-landing-in-frostmere</link>
       <guid isPermaLink="true">https://origins.habbo.com/community/article/5603/a-soft-landing-in-frostmere</guid>
@@ -69,13 +76,6 @@
       <guid isPermaLink="true">https://origins.habbo.com/community/article/5534/changed-your-mind-cancel-or-return-catalogue-purchases</guid>
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
       <description>Changed Your Mind? Cancel Or Return Catalogue Purchases</description>
-    </item>
-    <item>
-      <title>Glide Into Glory: Win The Exclusive Jade Sleigh!</title>
-      <link>https://origins.habbo.com/community/article/5545/glide-into-glory-win-the-exclusive-jade-sleigh</link>
-      <guid isPermaLink="true">https://origins.habbo.com/community/article/5545/glide-into-glory-win-the-exclusive-jade-sleigh</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Glide Into Glory: Win The Exclusive Jade Sleigh!</description>
     </item>
   </channel>
 </rss>
