@@ -6,7 +6,14 @@
     <description>Latest news from Habbo Hotel Origins</description>
     <language>en</language>
     <atom:link href="https://raw.githubusercontent.com/nert69/rss-feeds/main/habbo-origins-community.rss" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 26 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>This Week’s Events</title>
+      <link>https://origins.habbo.com/community/article/5654/this-weeks-events-50</link>
+      <guid isPermaLink="true">https://origins.habbo.com/community/article/5654/this-weeks-events-50</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <description>This Week’s Events</description>
+    </item>
     <item>
       <title>What’s New: Save Your Favourite Looks And Try Dark Mode</title>
       <link>https://origins.habbo.com/community/article/5672/whats-new-save-your-favourite-looks-and-try-dark-mode</link>
@@ -69,13 +76,6 @@
       <guid isPermaLink="true">https://origins.habbo.com/community/article/5574/the-great-snowglobe-scavenger-hunt</guid>
       <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
       <description>The Great Snowglobe Scavenger Hunt</description>
-    </item>
-    <item>
-      <title>Event Creators: Five New Faces And A Fantastic Year!</title>
-      <link>https://origins.habbo.com/community/article/5570/event-creators-five-new-faces-and-a-fantastic-year</link>
-      <guid isPermaLink="true">https://origins.habbo.com/community/article/5570/event-creators-five-new-faces-and-a-fantastic-year</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Event Creators: Five New Faces And A Fantastic Year!</description>
     </item>
   </channel>
 </rss>
