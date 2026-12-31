@@ -6,7 +6,14 @@
     <description>Latest news from Habbo Hotel Origins</description>
     <language>en</language>
     <atom:link href="https://raw.githubusercontent.com/nert69/rss-feeds/main/habbo-origins-community.rss" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 30 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Dyes On Trial: Have Your Say</title>
+      <link>https://origins.habbo.com/community/article/5683/dyes-on-trial-have-your-say</link>
+      <guid isPermaLink="true">https://origins.habbo.com/community/article/5683/dyes-on-trial-have-your-say</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Dyes On Trial: Have Your Say</description>
+    </item>
     <item>
       <title>There’s A Stray Waiting To Meet You: The Wrangling Trial Is Open!</title>
       <link>https://origins.habbo.com/community/article/5681/theres-a-stray-waiting-to-meet-you-the-wrangling-trial-is-open</link>
@@ -69,13 +76,6 @@
       <guid isPermaLink="true">https://origins.habbo.com/community/article/5592/the-great-holiday-duck-out</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
       <description>The Great Holiday Duck-out</description>
-    </item>
-    <item>
-      <title>Development Blog – Breathing New Life Into Furniture With Dyes</title>
-      <link>https://origins.habbo.com/community/article/5555/development-blog-breathing-new-life-into-furniture-with-dyes</link>
-      <guid isPermaLink="true">https://origins.habbo.com/community/article/5555/development-blog-breathing-new-life-into-furniture-with-dyes</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Development Blog – Breathing New Life Into Furniture With Dyes</description>
     </item>
   </channel>
 </rss>
